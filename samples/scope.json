@@ -1,0 +1,9 @@
+{
+  "allowed_hosts": [
+    "127.0.0.1"
+  ],
+  "prohibited_actions": [
+    "scanning third-party hosts"
+  ],
+  "classroom_rule": "Explicit loopback testing or --self-test local allowlist only."
+}
